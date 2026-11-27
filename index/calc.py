@@ -1,2 +1,3 @@
 def calculate(a, b):
-    pass
+    res = a + b
+    return res
